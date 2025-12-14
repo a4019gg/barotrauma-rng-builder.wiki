@@ -21,4 +21,4 @@ Welcome to the official documentation for the Barotrauma RNG Builder, a visual e
 
 The Barotrauma RNG Builder is a web-based tool designed to simplify the creation of complex ScriptedEvents (randomly generated events) within the game Barotrauma. It allows you to visually construct event trees using RNG, Item Spawning, Creature Spawning, and Affliction nodes, eliminating the need for manual XML editing.
 
-[Read in Russian (Читать на русском)](Home-ru) <!-- Ссылка на русскую версию -->
+[Read in Russian (Читать на русском)](Home_RU)
